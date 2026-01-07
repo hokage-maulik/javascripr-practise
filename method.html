@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //  bubbel short
+
+        // var arr=[0,2,3,-4,100,-101,200]
+        // var i=0
+        // while(i < arr.length - 1){
+        //     if(arr[i] > arr[i+1]){
+        //         let tmp=arr[i+1]
+        //         arr [i+1]=arr[i]
+        //         arr[i]=tmp 
+        //         i--
+        //     }else {
+        //         i++
+
+        //     }
+        // }
+
+        // console.log(arr)
+        //  selection sort
+        // var arr=[0,-1,33,2,100,99,22]
+        // for(let i=0;i < arr.length-1;i++){
+        //    min=i
+        //    for(j=i+1;j<arr.length;j++){
+        //     if(arr[j] < arr[min]){
+        //         min=j
+
+        //     }
+
+
+        //    }
+        //    let temp=arr[min]
+        //    arr[min]=arr[i]
+        //    arr[i]=temp
+
+        // }
+        // console.log(arr)
+
+        // function quickSort(arr){
+        //     if(arr.length<=1){
+        //         return arr
+
+        //     }
+        //     let m=arr[Math.floor(arr.length/2)]
+        //     let l=[]
+        //     let r=[]
+
+        //     for(i=0;i < arr.length;i++){
+        //         if(arr[i < m]){
+        //             l.push(arr[i])
+
+        //         }else if(arr[i] > m){
+        //             r.push(arr[i])
+
+        //         }
+
+
+        //     }
+        //     return [...quickSort(l),m,...quickSort(r)]
+
+        // }
+        // const arr=[22,33,1,10,100]
+        // const k=quickSort(arr)
+        // console.log(k)
+
+
+        // function binary(arr,target){
+        //     let left=0
+        //     let right=arr.length-1
+        //     let mid=Math.floor((left+right)/2)
+        //     while(left <= right){
+        //         if(arr[mid]==target){
+        //             return mid
+        //         }else if(arr[mid] < target){
+
+        //             left=mid+1
+        //         }else{
+
+        //             right=mid-1
+        //         }
+
+
+        //     }
+        //     return -1
+
+        //    }
+        //    console.log(binary([1,2,34,44,5],34))
+
+        //  function binary(arr,target){
+        //     let left=0
+        //     let right=arr.length-1
+        //     let mid=Math.floor((left+right)/2)
+        //     while(left <=right){
+        //         if(arr[mid]==target){
+        //                  return mid
+        //         }else if(arr[mid]<target){
+        //               left=mid+1
+        //         }else {
+        //             right=mid-1
+        //         }
+
+        //     }
+        //     return -1
+        //  }
+        // console.log(binary([11,14,15,16,17],15))
+
+        // function binary(arr,target){
+        //     let left=0 
+        //     let right=arr.length-1
+        //     let mid=Math.floor((left+right/2))
+        //     while(left <= right){
+        //     if(arr[mid]==target){
+        //          return mid
+        //     } else if(arr[mid] < target){
+        //        left=mid+1
+
+        //     } else {
+        //         right=mid-1
+        //     }
+        //     }
+        //     return -1
+        // }
+        // console.log(binary([1,2,3,4,5],3))
+
+        // function isPalindrome(str) {
+
+        //     return str === str.split("").reverse().join("");
+
+        // }
+        //  console.log(isPalindrome("nayan"))
+
+        // function factorial(num){
+
+        //     if(num===0 || num===1){
+
+        //      return 1
+        //     }else{
+        //      return  num * factorial (num-1)
+
+        //     }
+        // }
+
+        // console.log(factorial(4))
+
+    //     let num = 5; 
+    //     for(let i=0;i<=10;i++){
+
+    //    console.log(`5 *${i}=${num * i} `)
+    //     }
+   
+
+    // let arr=[1,2,3,4,5,6]
+    //    target=4
+    //    let left=0 
+    //    let right=arr.length-1 
+    //    let result=0
+    //    while(left <=right){
+    //        let mid=Math.floor((left+right)/2)
+
+    //     if(arr[mid]==target){
+    //         result= mid
+    //         break;
+    //     }else if(arr[mid]<target){
+    //          left=mid+1
+    //     }else{
+    //         right=mid-1
+    //     }
+
+    //    }
+    //    console.log(result)
+
+    function merge(l,r){
+            let result=[]
+            let right=0
+            let left=0
+            while(left<l.length && right<r.length){
+                if(l[left] < r[right]){
+                    result.push(l[left])
+                    left++
+
+                }else{
+                    result.push(r[right])
+                    right++
+                }
+
+            }
+            return result.concat(l.slice(left).concat(r.slice(right)))
+        
+
+         }
+         const arr=[-1,0,19,100,1,2]
+         const k=mergeSort(arr)
+         console.log(k)
+          
+
+         let num=45 
+      let binary=''
+      while(num>0){
+        let digit=num%2 
+        binary=digit+binary 
+        num=Math.floor(num/2)
+      }
+      console.log(binary)
+    
+    </script>
+
+</body>
+
+</html>
